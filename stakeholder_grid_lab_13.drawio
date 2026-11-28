@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="lab13-grid" name="Вплив та інтерес">
+    <mxGraphModel dx="1010" dy="660" grid="0" guides="1" connect="1" arrows="1" page="1" pageScale="1" pageWidth="1010" pageHeight="660" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="background" value="" style="fillColor=#FFFFFF;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1010" height="660" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Матриця «Вплив / Інтерес»" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=35;fontColor=#17283D;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="38" y="27" width="930" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="Хмарна база знань «ТехноСервіс» · етап MVP і пілоту" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=19;fontColor=#4A6076;fontStyle=0;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="39" y="82" width="925" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="satisfied" value="" style="rounded=1;absoluteArcSize=1;arcSize=13;fillColor=#FFF5DF;strokeColor=#E7CB8E;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="135" y="177" width="414" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="satisfied-title" value="Keep Satisfied" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=23;fontColor=#64471B;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="155" y="192" width="374" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="satisfied-description" value="Підтримувати задоволення" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#64471B;fontStyle=0;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="155" y="227" width="374" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="satisfied-tile-0" value="" style="rounded=1;absoluteArcSize=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#E7CB8E;" vertex="1" parent="1">
+          <mxGeometry x="155" y="264" width="374" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="satisfied-stakeholder-0" value="Служба інформаційної безпеки" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#17283D;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="166" y="264" width="353" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="closely" value="" style="rounded=1;absoluteArcSize=1;arcSize=13;fillColor=#E6F1FF;strokeColor=#ABC8EE;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="559" y="177" width="414" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="closely-title" value="Manage Closely" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=23;fontColor=#214D7D;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="579" y="192" width="374" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="closely-description" value="Тісно співпрацювати" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#214D7D;fontStyle=0;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="579" y="227" width="374" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="closely-tile-0" value="" style="rounded=1;absoluteArcSize=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#ABC8EE;" vertex="1" parent="1">
+          <mxGeometry x="579" y="264" width="374" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="closely-stakeholder-0" value="Спонсор проєкту (директор)" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#17283D;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="590" y="264" width="353" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="closely-tile-1" value="" style="rounded=1;absoluteArcSize=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#ABC8EE;" vertex="1" parent="1">
+          <mxGeometry x="579" y="307" width="374" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="closely-stakeholder-1" value="Власник продукту (Product Owner)" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#17283D;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="590" y="307" width="353" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor" value="" style="rounded=1;absoluteArcSize=1;arcSize=13;fillColor=#F1F4F7;strokeColor=#C8D4DF;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="135" y="382" width="414" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-title" value="Monitor" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=23;fontColor=#3E546A;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="155" y="397" width="374" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-description" value="Спостерігати" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#3E546A;fontStyle=0;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="155" y="432" width="374" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-tile-0" value="" style="rounded=1;absoluteArcSize=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#C8D4DF;" vertex="1" parent="1">
+          <mxGeometry x="155" y="469" width="374" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="monitor-stakeholder-0" value="Працівники бухгалтерії поза пілотом" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#17283D;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="166" y="469" width="353" height="36" as="geometry" />
+        </mxCell>
+        <mxCell id="informed" value="" style="rounded=1;absoluteArcSize=1;arcSize=13;fillColor=#E5F5F0;strokeColor=#A1D0C0;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="559" y="382" width="414" height="195" as="geometry" />
+        </mxCell>
+        <mxCell id="informed-title" value="Keep Informed" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=23;fontColor=#1C594B;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="579" y="397" width="374" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="informed-description" value="Тримати в курсі" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#1C594B;fontStyle=0;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="579" y="432" width="374" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="informed-tile-0" value="" style="rounded=1;absoluteArcSize=1;arcSize=10;fillColor=#FFFFFF;strokeColor=#A1D0C0;" vertex="1" parent="1">
+          <mxGeometry x="579" y="469" width="374" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="informed-stakeholder-0" value="Працівники технічної підтримки&#10;(учасники пілоту)" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=17;fontColor=#17283D;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="590" y="469" width="353" height="61" as="geometry" />
+        </mxCell>
+        <mxCell id="axis-y" value="" edge="1" parent="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=9;strokeColor=#39516B;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="114" y="598" as="sourcePoint" />
+            <mxPoint x="114" y="167" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="axis-x" value="" edge="1" parent="1" style="edgeStyle=none;endArrow=block;endFill=1;endSize=9;strokeColor=#39516B;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="114" y="598" as="sourcePoint" />
+            <mxPoint x="976" y="598" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="y-title" value="Вплив (Y)" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=19;fontColor=#17283D;fontStyle=1;align=left;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="38" y="132" width="170" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="y-high" value="Високий" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#17283D;fontStyle=0;align=right;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="16" y="257" width="86" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="y-low" value="Низький" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#17283D;fontStyle=0;align=right;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="16" y="460" width="86" height="29" as="geometry" />
+        </mxCell>
+        <mxCell id="x-low" value="Низький" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#17283D;fontStyle=0;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="135" y="611" width="414" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="x-high" value="Високий" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=16;fontColor=#17283D;fontStyle=0;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="559" y="611" width="414" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="x-title" value="Інтерес (X)" style="shape=label;fillColor=none;strokeColor=none;html=0;whiteSpace=wrap;fontFamily=Arial;fontSize=19;fontColor=#17283D;fontStyle=1;align=center;verticalAlign=middle;spacing=0;" vertex="1" parent="1">
+          <mxGeometry x="442" y="610" width="220" height="32" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
